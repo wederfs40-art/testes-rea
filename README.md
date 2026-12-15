@@ -25,6 +25,7 @@ testes-rea/
 ├── index.html
 ├── package.json
 ├── vite.config.ts
+├── rea_original/        # Cópia de referência de https://github.com/morluto/rea
 └── src/
     ├── App.tsx
     ├── App.css
